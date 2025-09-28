@@ -1,0 +1,19 @@
+{
+	"version": 1,
+	"bar": [
+		{
+			"type": "module",
+			"path": "app.py",
+			"author": "rishabh & amer"
+		}
+	],
+	"colors": {
+		"foreground": "(62, 47, 47)",
+		"background": "(255, 183, 197)",
+		"border": "(255, 183, 197)",
+		"widget": "(255, 183, 197)",
+		"primary": "(179, 128, 146)",
+		"transparency": 105
+	},
+	"entry": "splash"
+}
